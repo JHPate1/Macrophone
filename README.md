@@ -11,7 +11,7 @@ Runs off a XIAO RP2040, 24-bit ADC and DAC, dual low-noise LDOs, a tiny 0.96 inc
 
 ## Parts breakdown
 
-80 x 124 mm 2-layer vertical PCB. Capsule, OLED, knob, and mute button straight down the middle. USB-C and 3.5 mm aux at the bottom.
+99 x 99 mm 2-layer PCB. Capsule, OLED, knob, and USB-C down the middle, mute and 3.5 mm aux on the right edge, power debug LEDs on the left.
 
 | Section | What it does | Main parts |
 | --- | --- | --- |
