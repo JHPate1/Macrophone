@@ -1,4 +1,4 @@
-# December 20, 2026: Power!!!!
+# Power!!!!
 
 *1h*
 
@@ -14,7 +14,7 @@ Also learned the importance of PWR Flags
 
 ---
 
-# December 20, 2026: Amp systema are weird..
+# Amp systema are weird..
 
 *2h 18m*
 
@@ -28,7 +28,7 @@ The worse is yet to come....
 
 ---
 
-# December 20, 2026: The worse is here...
+# The worse is here...
 
 *5h 30m*
 
@@ -42,7 +42,7 @@ These chips are so greedy they need 2 POWER RAILS (3.3V digital and 4.5V analog)
 
 ---
 
-# December 20, 2026: Simplicity at Last!!
+# Simplicity at Last!!
 
 *1h*
 
@@ -54,7 +54,7 @@ Probably not even gonna make half of these things. We'll see
 
 ---
 
-# December 20, 2026: Holy Filtering...
+# Holy Filtering...
 
 *4h 36m*
 
@@ -66,7 +66,7 @@ This is literally just "let me plug headphones into the mic for monitoring." Sim
 
 ---
 
-# December 20, 2026: Controls...
+# Controls...
 
 *3h*
 
@@ -76,7 +76,7 @@ Remember when i said you guys get a sneak peak. Yep, i put everything in anyway.
 
 ---
 
-# December 20, 2026: Routed PCB
+# Routed PCB
 
 *13h 24m*
 
@@ -100,7 +100,7 @@ DRC finally says 0 violations, 0 unconnected items, 0 footprint errors. Gerbers 
 
 ---
 
-# December 20, 2026: Holdup
+# Holdup
 
 *1h*
 
@@ -110,7 +110,9 @@ I remember the time i had NO debug led's, NOT THIS TIME. I went over and put som
 
 ---
 
-# December 20, 2026: CAD!!
+# After Design
+
+## CAD!!
 
 *5h*
 
