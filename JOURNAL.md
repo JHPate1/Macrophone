@@ -110,9 +110,7 @@ I remember the time i had NO debug led's, NOT THIS TIME. I went over and put som
 
 ---
 
-# After Design
-
-## CAD!!
+# CAD!!
 
 *5h*
 
@@ -121,3 +119,15 @@ OH GOD FINALLY IM DONE. LET ME OUT OF THIS TORTURE CHAMBER. (Yes my ender 3 blew
 Lowk pretty simple cad. The black thing ontop is Foam
 
 ![CAD!!](images/journal/09-cad.png)
+
+---
+
+# After Design
+
+## Shrink Le PCB
+
+*5h 18m*
+
+Working on this for the past day or so. I had to shrink the PCB to fit PCBWays  $5 PCB promo. It's done though so yay. Not much changes made, i quite literally just moved shi around with shove traces and vias.
+
+![Shrink Le PCB](images/journal/10-shrink-pcb.png)
