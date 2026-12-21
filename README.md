@@ -1,4 +1,5 @@
 # MacroPhone
+- Note, AI was used in the formatting of this readme which falls under the acceptable 30% AI limit set by hackclub, rest assured the rest is made by a real human <3
 
 Ever heard of a microphone?
 
